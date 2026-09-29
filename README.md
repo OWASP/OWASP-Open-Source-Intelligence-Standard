@@ -18,13 +18,13 @@
 </p>
 
 <p>
-<a href="https://www.owasp.community/projects/open-source-intelligence-standard"><img src="https://img.shields.io/badge/OWASP-INCUBATOR-1c1c1c?style=for-the-badge&logo=owasp&logoColor=white&labelColor=000000" alt="OWASP Incubator project"></a>
+<a href="https://owasp.org/projects/open-source-intelligence-standard"><img src="https://img.shields.io/badge/OWASP-INCUBATOR-1c1c1c?style=for-the-badge&logo=owasp&logoColor=white&labelColor=000000" alt="OWASP Incubator project"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/LICENCE-CC_BY--SA_4.0-1c1c1c?style=for-the-badge&logo=creativecommons&logoColor=white&labelColor=000000" alt="Licensed CC BY-SA 4.0"></a>
-<a href="https://owasp.org/OWASP-Open-Source-Intelligence-Standard/"><img src="https://img.shields.io/badge/SITE-owasp.org-1c1c1c?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=000000" alt="Published site"></a>
+<a href="https://owasp.org/projects/open-source-intelligence-standard"><img src="https://img.shields.io/badge/SITE-owasp.org-1c1c1c?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=000000" alt="Published site"></a>
 <a href="#validate-the-repository"><img src="https://img.shields.io/badge/PYTHON-3.10+-1c1c1c?style=for-the-badge&logo=python&logoColor=white&labelColor=000000" alt="Python 3.10 or newer"></a>
 </p>
 
-**[Read the standard](oovs/v0.1/standard.md)**  ·  **[The ten requirements](https://owasp.org/OWASP-Open-Source-Intelligence-Standard/requirements.html)**  ·  **[For evaluators](https://owasp.org/OWASP-Open-Source-Intelligence-Standard/adoption.html)**  ·  **[OWASP project page](https://www.owasp.community/projects/open-source-intelligence-standard)**
+**[Read the standard](oovs/v0.1/standard.md)**  ·  **[The ten requirements](https://owasp.github.io/OWASP-Open-Source-Intelligence-Standard/requirements.html)**  ·  **[For evaluators](https://owasp.github.io/OWASP-Open-Source-Intelligence-Standard/adoption.html)**  ·  **[OWASP project page](https://owasp.org/projects/open-source-intelligence-standard)**
 
 </div>
 
@@ -121,7 +121,7 @@ and what counts as failure. None depends on a particular tool, vendor, or platfo
 </div>
 
 Cite a requirement by its identifier, for example `OWASP OOVS v0.1.0, OOVS-v0.1.0-04`. The
-[plain-language walkthrough](https://owasp.org/OWASP-Open-Source-Intelligence-Standard/requirements.html)
+[plain-language walkthrough](https://owasp.github.io/OWASP-Open-Source-Intelligence-Standard/requirements.html)
 explains each one without the normative wording.
 
 ---
@@ -264,7 +264,7 @@ The same command runs in [CI](.github/workflows/validate-structured-assets.yml) 
 </table>
 
 The authoritative leader record is the
-[OWASP project page](https://www.owasp.community/projects/open-source-intelligence-standard). Open
+[OWASP project page](https://owasp.org/projects/open-source-intelligence-standard). Open
 review roles are listed in [MAINTAINERS.md](MAINTAINERS.md), and the project actively wants
 reviewers from different organisations, regions, and legal contexts.
 
